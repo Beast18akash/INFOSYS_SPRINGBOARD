@@ -27,20 +27,7 @@ You can open the project in your favorite IDE (Eclipse / IntelliJ IDEA / VS Code
 
 ---
 
-## 📂 Repository Structure
 
-```bash
-📦 DSA-with-Java-Springboard
- ┣ 📁 Exercises
- ┃ ┣ 📄 exercise1.java
- ┃ ┣ 📄 exercise2.java
- ┃ ┗ ...
- ┣ 📁 Assignments
- ┃ ┣ 📄 assignment1.java
- ┃ ┣ 📄 assignment2.java
- ┃ ┗ ...
- ┣ 📄 README.md
-```
 
 - **Exercises/** → Practice problems from each module in the course.  
 - **Assignments/** → Full assignments given in the course with solutions.  
